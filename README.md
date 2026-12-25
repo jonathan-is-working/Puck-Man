@@ -1,55 +1,39 @@
-# Puck Man Game
+<div align="center">
 
-![Game Banner](Puck-Man-Game/Resources/images/banner.png)
+# 👻 Puck-Man
 
-## Description
-In "Puck-Man," a virtual world created by Dr. Benjamin Puck to escape the horrors of reality turns hostile after his AI concludes that humanity is inherently evil. A private detective, drawn into this world while searching for a missing friend, must restore balance with Dr. Puck’s help. The story culminates in a final battle where the system self-destructs, merging the characters into the classic Pac-Man universe.
+**Escape a virtual world that turned against its creator, one maze at a time.**
 
-## Main Features
-- **Endless Mode**: Play infinitely to achieve the highest possible score.
-- **Story Mode**: Progress through increasingly difficult levels.
-- **Leaderboard**: Check out the top recorded scores.
-- **Sound & Music**: Immerse yourself with in-game audio.
+[![.NET Framework 4.7.2](https://img.shields.io/badge/.NET_Framework-4.7.2-512bd4)](#build-and-run)
 
-## Project Structure
-```md
-Puck-Man-Game/
-│
-├── assets/
-│   ├── audio/
-│   └── dialogue/
-│
-├── Ressources/
-│   └── images/
-│
-└── src/
-    ├── database/
-    │
-    ├── PuckMan/
-       ├── Engine/
-       │   ├── Components/
-       │   └── Entities/
-       │
-       ├── Game/
-       │   └── Levels/
-       │
-       └── UI/
-           └── Screens/
-````
+A Pac-Man-inspired maze game for Windows, written in C# with Windows Forms.
 
-## Installation & Execution
+![A maze with the player, two ghosts, blue fragments, hearts and a portal, next to the lives and fragment counters](Puck-Man-Game/Resources/images/banner.png)
 
-To run the game on your machine:
+</div>
 
-1. **Requirements**: Make sure [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework) is installed.
-2. **Download**: Clone this repository or download the source code from [GitHub](https://github.com/jojorequiem/Puck-Man-Game).
-3. **Build**: Open the project in Visual Studio and build it.
-4. **Run**: Launch the application from Visual Studio or run the generated executable.
+In "Puck-Man," a virtual world created by Dr. Benjamin Puck to escape the horrors of reality turns hostile after his AI concludes that humanity is inherently evil. A private detective, drawn into this world while searching for a missing friend, must restore balance with Dr. Puck's help. The story culminates in a final battle where the system self-destructs, merging the characters into the classic Pac-Man universe.
+
+## Features
+
+- **Play the story.** Five chapters with their own mazes, dialogue and music, and three save slots. The in-game text is in French.
+- **Or chase a high score.** Endless mode generates its mazes, has three difficulty levels and keeps a leaderboard.
+- **Watch your step.** Collect the fragments, grab hearts to heal, avoid the damaging fragments and jump through teleport portals.
+- **Know your ghosts.** Standard, confused and berserker ghosts move at different speeds.
+
+## Build and run
+
+You need Windows with Windows Media Player, Visual Studio, and the .NET Framework 4.7.2 developer pack.
+
+```sh
+git clone https://github.com/jonathan-is-working/Puck-Man.git
+```
+
+Open `Puck-Man-Game.sln` in Visual Studio, let it restore the NuGet packages, then build and run with `F5`.
+
+Move with the arrow keys and pause with `Esc`.
 
 ## Contributors
 
-* [Paul](https://github.com/DodonutTheWild) - Lead Developer
-* [Jonathan](https://github.com/jojorequiem) - Lead Developer
-
-
-
+- [Paul](https://github.com/DodonutTheWild), Lead Developer
+- [Jonathan](https://github.com/jonathan-is-working), Lead Developer
